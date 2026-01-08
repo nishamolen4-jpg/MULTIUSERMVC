@@ -1,0 +1,29 @@
+﻿@model MULTIUSERMVC.Models.LOGINCLS
+@{
+    ViewBag.Title = "Login_pageload";
+}
+
+<h2>Login_pageload</h2>
+<div>
+    @using (Html.BeginForm("Login_click", "LOGINDB", FormMethod.Get))
+    {
+        <div>
+            <label>Name:</label>
+        </div>
+        <div>
+            @Html.TextBoxFor(m => m.UNAME)
+            @Html.ValidationMessageFor(m => m.UNAME)
+        </div>
+        <div>
+            <label>password:</label>
+        </div>
+        <div>
+            @Html.TextBoxFor(m => m.PASSWORD)
+            @Html.ValidationMessageFor(m => m.PASSWORD)
+        </div>
+        <div>
+            <input type="submit" value="login" />
+            @Html.DisplayFor(m => m.MSG)
+        </div>
+    }
+</div>
