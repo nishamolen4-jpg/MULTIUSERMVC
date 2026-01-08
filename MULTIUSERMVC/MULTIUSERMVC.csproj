@@ -135,6 +135,13 @@
     <Compile Include="Controllers\HomeController.cs" />
     <Compile Include="Controllers\LOGINDBController.cs" />
     <Compile Include="Controllers\UserregdbController.cs" />
+    <Compile Include="gitupdatecheck.aspx.cs">
+      <DependentUpon>gitupdatecheck.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="gitupdatecheck.aspx.designer.cs">
+      <DependentUpon>gitupdatecheck.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Global.asax.cs">
       <DependentUpon>Global.asax</DependentUpon>
     </Compile>
@@ -171,6 +178,7 @@
     <Content Include="Content\bootstrap.min.css" />
     <Content Include="favicon.ico" />
     <Content Include="fonts\glyphicons-halflings-regular.svg" />
+    <Content Include="gitupdatecheck.aspx" />
     <Content Include="Global.asax" />
     <Content Include="Content\Site.css" />
     <Content Include="Model1.Context.tt">
